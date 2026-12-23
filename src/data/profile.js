@@ -8,7 +8,7 @@ export const profile = {
     linkedin: 'https://linkedin.com/in/mohamedaminehm',
     resume: '/AmineHM_resume.pdf',
     photo: '/AminePhoto.jpeg',
-    availability: 'Open to AI internships · 2026',
+    availability: 'Open to AI internships · 2027',
 }
 
 // A link is only rendered when it points somewhere real.
